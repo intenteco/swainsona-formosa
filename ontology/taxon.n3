@@ -1,0 +1,23 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/swainsona-formosa> a eco:FloraSpecimen ;
+    dct:title "Sturt Desert Pea" ;
+    dwc:scientificName "Swainsona formosa" ;
+    dwc:vernacularName "Sturt's desert pea" ;
+    dwc:kingdom "Plantae" ;
+    dwc:order "Fabales" ;
+    dwc:family "Fabaceae" ;
+    eco:bodyPlan "prostrate_herb" ;
+    eco:adultHeightM "0.2"^^xsd:decimal ;
+    eco:adultMassKg "0.12"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:subterraneanNetwork true ;
+    eco:nonViolent true ;
+    eco:wavelengthNm "650.0"^^xsd:decimal ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/swainsona-formosa#socket_root_or_mycelium> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/swainsona-formosa#socket_pollinator_or_substrate> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/swainsona-formosa#socket_inflorescence_or_cap> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/swainsona-formosa#socket_inspect> .
