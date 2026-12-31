@@ -1,0 +1,246 @@
+{
+  "schema": "webizen.open-master/v1",
+  "taxon_iri": "https://ns.civics.au/entity/taxa/swainsona-formosa",
+  "scientific_name": "Swainsona formosa (G.Don) Joy Thomps.",
+  "guild": "flora",
+  "source_note": "existing plinth-free 3D mesh upgraded with synthesized 1024x1024 PBR albedo/normal/ORM (pending hero sculpting)",
+  "human_review_status": "PENDING_HUMAN_REVIEW",
+  "art_approval": "PENDING_HUMAN_REVIEW",
+  "mesh": {
+    "vertices": 7060,
+    "triangles": 13940,
+    "min_y_m": 0.0,
+    "extents_m": [
+      0.9385,
+      0.3255,
+      0.9976
+    ]
+  },
+  "skeletal_ibms": [
+    {
+      "name": "root_collar",
+      "index": 0,
+      "parent": null,
+      "position_m": [
+        0.00998,
+        0.00651,
+        0.05946
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.00998,
+        -0.00651,
+        -0.05946,
+        1.0
+      ]
+    },
+    {
+      "name": "trunk_lower",
+      "index": 1,
+      "parent": 0,
+      "position_m": [
+        0.00998,
+        0.09114,
+        0.05946
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.00998,
+        -0.09114,
+        -0.05946,
+        1.0
+      ]
+    },
+    {
+      "name": "trunk_mid",
+      "index": 2,
+      "parent": 1,
+      "position_m": [
+        0.00998,
+        0.17576,
+        0.05946
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.00998,
+        -0.17576,
+        -0.05946,
+        1.0
+      ]
+    },
+    {
+      "name": "crown_hub",
+      "index": 3,
+      "parent": 2,
+      "position_m": [
+        0.00998,
+        0.25388,
+        0.05946
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.00998,
+        -0.25388,
+        -0.05946,
+        1.0
+      ]
+    },
+    {
+      "name": "bough_ne",
+      "index": 4,
+      "parent": 3,
+      "position_m": [
+        0.254,
+        0.27341,
+        0.29888
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.254,
+        -0.27341,
+        -0.29888,
+        1.0
+      ]
+    },
+    {
+      "name": "bough_nw",
+      "index": 5,
+      "parent": 3,
+      "position_m": [
+        -0.23404,
+        0.27341,
+        0.29888
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.23404,
+        -0.27341,
+        -0.29888,
+        1.0
+      ]
+    },
+    {
+      "name": "bough_se",
+      "index": 6,
+      "parent": 3,
+      "position_m": [
+        0.254,
+        0.26039,
+        -0.17995
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.254,
+        -0.26039,
+        0.17995,
+        1.0
+      ]
+    },
+    {
+      "name": "bough_sw",
+      "index": 7,
+      "parent": 3,
+      "position_m": [
+        -0.23404,
+        0.26039,
+        -0.17995
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.23404,
+        -0.26039,
+        0.17995,
+        1.0
+      ]
+    }
+  ],
+  "primary_10d_sha256": "f6a83fb35eedc4a8c2a480879f41a7bea8f2f29149c957f75f667de723852059"
+}

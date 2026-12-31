@@ -1,6 +1,13 @@
-@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dct: <http://purl.org/dc/terms/> .
+@prefix q42: <https://ns.civics.au/schema/q42#> .
+@prefix taxon: <https://ns.civics.au/entity/taxa/> .
 
-<https://ecopunk.org/entity/taxa/swainsona-formosa> a eco:FloraSpecimen ;
-    dct:title "Sturt Desert Pea" ;
-    eco:primaryTaxon <https://ecopunk.org/entity/taxa/swainsona-formosa#taxon> .
+taxon:swainsona-formosa-package
+    a dcat:Dataset, q42:PackageIndex ;
+    dct:title "Swainsona formosa (G.Don) Joy Thomps. Package Index"@en ;
+    dct:subject taxon:swainsona-formosa ;
+    q42:bundlePath "dist/swainsona-formosa.hmc" ;
+    q42:primaryContainer "dist/swainsona-formosa-pbr.10d" ;
+    q42:impostorAtlas "dist/swainsona-formosa.impo" ;
+    q42:humanReviewStatus "PENDING_HUMAN_REVIEW" .

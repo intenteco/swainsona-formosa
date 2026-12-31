@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 213248,
-    "path": "\\\\?\\C:\\github\\eco-intent\\swainsona-formosa\\dist\\swainsona-formosa.10d",
+    "path": "\\/?/<workspace>/eco-intent/swainsona-formosa/dist/swainsona-formosa.10d",
     "sha256": "84db00b01ca766fd17788c0d9d2eb303b7cd4fc83314159033ba52889c45d732"
   },
   "textures": {

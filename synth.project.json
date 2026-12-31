@@ -3,7 +3,7 @@
   "name": "swainsona-formosa",
   "domain": "biosphere",
   "work_packet": "TW-27",
-  "entity_iri": "https://ecopunk.org/entity/taxa/swainsona-formosa",
+  "entity_iri": "https://ns.civics.au/ecopunk/entity/taxa/swainsona-formosa",
   "entry_source": "source/swainsona-formosa.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",

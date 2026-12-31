@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/swainsona-formosa",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/swainsona-formosa",
   "slug": "swainsona-formosa",
   "title": "Sturt Desert Pea",
   "source_repo": "eco-intent",
