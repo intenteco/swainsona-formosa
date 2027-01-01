@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 213248,
-    "path": "\\/?/<workspace>/eco-intent/swainsona-formosa/dist/swainsona-formosa.10d",
-    "sha256": "84db00b01ca766fd17788c0d9d2eb303b7cd4fc83314159033ba52889c45d732"
+    "bytes": 232832,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\swainsona-formosa\\cubic\\export\\swainsona-formosa-pbr.10d",
+    "sha256": "ea4e6c409d6a7df4104fa745a80d6e61dd53f98340add8e6465408130493a743"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 134209,
+      "bytes": 4757674,
       "camera_distance_applied": 1.9865138530731201,
       "camera_distance_requested": 1.9865138530731201,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "1dc099e3d759189543459c66d4fdcbf6190b7dde240611bc06f5b47bfcbad442",
+      "sha256": "d96d65980ebc36f33507b32b0d96f73b54c5551f553fce3e0b24f17bdd63202a",
       "width": 2048
     },
     {
-      "bytes": 128769,
+      "bytes": 4740710,
       "camera_distance_applied": 1.9865138530731201,
       "camera_distance_requested": 1.9865138530731201,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "c74b659f147de02bb1c265d68ec13a9eb94e272a9f14dc60e5180d677dc0e510",
+      "sha256": "4c3fb72be4c3fae60927f34703769d1d9f88ac773a344a72d50f1e0bb6e4fc45",
       "width": 2048
     },
     {
-      "bytes": 122920,
+      "bytes": 4740994,
       "camera_distance_applied": 1.9865138530731201,
       "camera_distance_requested": 1.9865138530731201,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "7efc5bae3b19d531d5194e71e83158b8e512b84932d5ee3465504be9a82e6f51",
+      "sha256": "0fbeaeb2cfa40a6c0f8389a555d11970335336605078929d03d751e647b6fedc",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-27",
-  "slug": "swainsona-formosa",
-  "inspected_by_generator": false
+  ]
 }
