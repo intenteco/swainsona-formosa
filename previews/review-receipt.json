@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 1.9865138530731201,
     "screen_space_ao_available": true,
@@ -60,19 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 232832,
-    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\swainsona-formosa\\cubic\\export\\swainsona-formosa-pbr.10d",
-    "sha256": "ea4e6c409d6a7df4104fa745a80d6e61dd53f98340add8e6465408130493a743"
+    "bytes": 237888,
+    "path": "\\\\?\\C:\\github\\eco-intent\\swainsona-formosa\\dist\\swainsona-formosa-pbr.10d",
+    "sha256": "de965b8c0dd1332b47d65f02620119271d10762226a10d034524d02428106ca4"
   },
   "textures": {
-    "auto_discovered": false,
+    "asset_key": "outputs/swainsona-formosa-pbr.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\swainsona-formosa\\dist\\swainsona-formosa.hmc",
+    "hmc_sha256": "be3c2696be3174b0c7ab8bc320dd5c41ddb4b0d1c6d239dea23d9c4125e38610",
     "requested": 0,
-    "resident": 0,
-    "status": "no external MAT4 textures referenced"
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 4757674,
+      "bytes": 676987,
       "camera_distance_applied": 1.9865138530731201,
       "camera_distance_requested": 1.9865138530731201,
       "camera_pitch": 0.2800000011920929,
@@ -83,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "d96d65980ebc36f33507b32b0d96f73b54c5551f553fce3e0b24f17bdd63202a",
-      "width": 2048
+      "height": 768,
+      "sha256": "84ee3c1760594af62caa834e808b551fa2546a3d098338beea7734f424b7cefc",
+      "width": 768
     },
     {
-      "bytes": 4740710,
+      "bytes": 672936,
       "camera_distance_applied": 1.9865138530731201,
       "camera_distance_requested": 1.9865138530731201,
       "camera_pitch": 0.11999999731779099,
@@ -99,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "4c3fb72be4c3fae60927f34703769d1d9f88ac773a344a72d50f1e0bb6e4fc45",
-      "width": 2048
+      "height": 768,
+      "sha256": "72e8b46cef085039d59f68330cddd2a039c28fedfa04a406e654b93608b2705d",
+      "width": 768
     },
     {
-      "bytes": 4740994,
+      "bytes": 671609,
       "camera_distance_applied": 1.9865138530731201,
       "camera_distance_requested": 1.9865138530731201,
       "camera_pitch": 0.11999999731779099,
@@ -115,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "0fbeaeb2cfa40a6c0f8389a555d11970335336605078929d03d751e647b6fedc",
-      "width": 2048
+      "height": 768,
+      "sha256": "1c528a0bf01a288d52b0eb49448efe9ed783dcd39dd4f182544e0261452f9d6f",
+      "width": 768
     }
   ]
 }
